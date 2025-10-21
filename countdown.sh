@@ -12,4 +12,6 @@ while [ "$N" -gt 0 ]; do
     sleep 1
 done
 
+echo "Liftoff!"
+
 
